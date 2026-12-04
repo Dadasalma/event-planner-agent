@@ -1,0 +1,249 @@
+[
+    {
+        "id":  "TC-01",
+        "expected_status":  "completed",
+        "input":  {
+                      "event_type":  "Tech Summit",
+                      "city":  "Haifa",
+                      "guest_capacity":  250,
+                      "season":  "Fall",
+                      "client_industry":  "Technology",
+                      "catering_style":  "Buffet",
+                      "av_complexity":  3
+                  }
+    },
+    {
+        "id":  "TC-02",
+        "expected_status":  "completed",
+        "input":  {
+                      "event_type":  "Annual Conference",
+                      "city":  "Ramat Gan",
+                      "guest_capacity":  100,
+                      "season":  "Winter",
+                      "client_industry":  "Finance",
+                      "catering_style":  "Plated Fine Dining",
+                      "av_complexity":  4
+                  }
+    },
+    {
+        "id":  "TC-03",
+        "expected_status":  "completed",
+        "input":  {
+                      "event_type":  "Product Launch",
+                      "city":  "haifa",
+                      "guest_capacity":  150,
+                      "season":  "Spring",
+                      "client_industry":  "Retail",
+                      "catering_style":  "Cocktail Reception",
+                      "av_complexity":  3
+                  }
+    },
+    {
+        "id":  "TC-04",
+        "expected_status":  "completed",
+        "input":  {
+                      "event_type":  "Tech Summit",
+                      "city":  "Beer Sheva",
+                      "guest_capacity":  300,
+                      "season":  "Summer",
+                      "client_industry":  "Technology",
+                      "catering_style":  "Buffet",
+                      "av_complexity":  2
+                  }
+    },
+    {
+        "id":  "TC-05",
+        "expected_status":  "completed",
+        "input":  {
+                      "event_type":  "Corporate Gala",
+                      "city":  "Haifa",
+                      "guest_capacity":  200,
+                      "season":  "Winter",
+                      "client_industry":  "Healthcare",
+                      "catering_style":  "Plated Fine Dining",
+                      "av_complexity":  3
+                  }
+    },
+    {
+        "id":  "TC-06",
+        "expected_status":  "completed",
+        "input":  {
+                      "event_type":  "Workshop",
+                      "city":  "Ramat Gan",
+                      "guest_capacity":  60,
+                      "season":  "Spring",
+                      "client_industry":  "Education",
+                      "catering_style":  "Buffet",
+                      "av_complexity":  2
+                  }
+    },
+    {
+        "id":  "TC-07",
+        "expected_status":  "completed",
+        "input":  {
+                      "event_type":  "Annual Conference",
+                      "city":  "Haifa",
+                      "guest_capacity":  400,
+                      "season":  "Fall",
+                      "client_industry":  "Finance",
+                      "catering_style":  "Buffet",
+                      "av_complexity":  4
+                  }
+    },
+    {
+        "id":  "TC-08",
+        "expected_status":  "completed",
+        "input":  {
+                      "event_type":  "Trade Show",
+                      "city":  "Petah Tikva",
+                      "guest_capacity":  4950,
+                      "season":  "Spring",
+                      "client_industry":  "Manufacturing",
+                      "catering_style":  "Cocktail Reception",
+                      "av_complexity":  3
+                  }
+    },
+    {
+        "id":  "TC-09",
+        "expected_status":  "completed",
+        "input":  {
+                      "event_type":  "Executive Retreat",
+                      "city":  "Beer Sheva",
+                      "guest_capacity":  40,
+                      "season":  "Fall",
+                      "client_industry":  "Consulting",
+                      "catering_style":  "Plated Fine Dining",
+                      "av_complexity":  1
+                  }
+    },
+    {
+        "id":  "TC-10",
+        "expected_status":  "completed",
+        "input":  {
+                      "event_type":  "Tech Summit",
+                      "city":  "Ramat Gan",
+                      "guest_capacity":  350,
+                      "season":  "Summer",
+                      "client_industry":  "Technology",
+                      "catering_style":  "Buffet",
+                      "av_complexity":  5
+                  }
+    },
+    {
+        "id":  "TC-11",
+        "expected_status":  "completed",
+        "input":  {
+                      "event_type":  "Product Launch",
+                      "city":  "Haifa",
+                      "guest_capacity":  120,
+                      "season":  "Spring",
+                      "client_industry":  "Retail",
+                      "catering_style":  "Cocktail Reception",
+                      "av_complexity":  3,
+                      "max_budget_usd":  24000
+                  }
+    },
+    {
+        "id":  "TC-12",
+        "expected_status":  "completed",
+        "input":  {
+                      "event_type":  "Annual Conference",
+                      "city":  "Petah Tikva",
+                      "guest_capacity":  180,
+                      "season":  "Winter",
+                      "client_industry":  "Energy",
+                      "catering_style":  "Buffet",
+                      "av_complexity":  2
+                  }
+    },
+    {
+        "id":  "TC-13",
+        "expected_status":  "completed",
+        "input":  {
+                      "event_type":  "Networking Mixer",
+                      "city":  "Beer Sheva",
+                      "guest_capacity":  90,
+                      "season":  "Summer",
+                      "client_industry":  "Media",
+                      "catering_style":  "Cocktail Reception",
+                      "av_complexity":  2
+                  }
+    },
+    {
+        "id":  "TC-14",
+        "expected_status":  "completed",
+        "input":  {
+                      "event_type":  "Board Meeting",
+                      "city":  "Haifa",
+                      "guest_capacity":  30,
+                      "season":  "Fall",
+                      "client_industry":  "Finance",
+                      "catering_style":  "Plated Fine Dining",
+                      "av_complexity":  2
+                  }
+    },
+    {
+        "id":  "TC-15",
+        "expected_status":  "completed",
+        "input":  {
+                      "event_type":  "Tech Summit",
+                      "city":  "Petah Tikva",
+                      "guest_capacity":  220,
+                      "season":  "Winter",
+                      "client_industry":  "Technology",
+                      "catering_style":  "Buffet",
+                      "av_complexity":  3
+                  }
+    },
+    {
+        "id":  "TC-16",
+        "expected_status":  "abstained",
+        "input":  {
+                      "event_type":  "Tech Summit",
+                      "city":  "Casablanca",
+                      "guest_capacity":  200,
+                      "season":  "Spring"
+                  }
+    },
+    {
+        "id":  "TC-17",
+        "expected_status":  "abstained",
+        "input":  {
+                      "event_type":  "Tech Summit",
+                      "city":  "Haifa",
+                      "guest_capacity":  0,
+                      "season":  "Fall"
+                  }
+    },
+    {
+        "id":  "TC-18",
+        "expected_status":  "abstained",
+        "input":  {
+                      "event_type":  "",
+                      "city":  "Haifa",
+                      "guest_capacity":  150,
+                      "season":  "Spring"
+                  }
+    },
+    {
+        "id":  "TC-19",
+        "expected_status":  "abstained",
+        "input":  {
+                      "event_type":  "Annual Conference",
+                      "city":  "Haifa",
+                      "guest_capacity":  300,
+                      "season":  "Fall",
+                      "max_budget_usd":  500
+                  }
+    },
+    {
+        "id":  "TC-20",
+        "expected_status":  "escalated",
+        "input":  {
+                      "event_type":  "Mega Festival",
+                      "city":  "Haifa",
+                      "guest_capacity":  8500,
+                      "season":  "Summer"
+                  }
+    }
+]
