@@ -22,5 +22,6 @@ jobs:
       - name: Download dataset for CI
         run: python ai/data_loader.py
       - name: Run pytest
-        run: python -m pytest -v
+        run: python -m python -m pytest -v
+
 
