@@ -9,6 +9,8 @@ on:
 jobs:
   test:
     runs-on: ubuntu-latest
+    env:
+      PYTHONPATH: .
     steps:
       - uses: actions/checkout@v4
       - name: Set up Python 3.11
@@ -22,6 +24,4 @@ jobs:
       - name: Download dataset for CI
         run: python ai/data_loader.py
       - name: Run pytest
-        run: python -m python -m pytest -v
-
-
+        run: python -m pytest -v
