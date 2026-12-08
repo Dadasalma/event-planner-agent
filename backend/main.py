@@ -1,4 +1,6 @@
-﻿from fastapi import FastAPI
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
+from fastapi import FastAPI
 from pydantic import BaseModel, Field
 from ai.agent import run_event_planner_agent
 
@@ -28,3 +30,44 @@ def health_check() -> dict[str, str]:
 @app.post("/plan")
 def create_event_plan(payload: EventPlanRequest) -> dict:
     return run_event_planner_agent(payload.model_dump())
+
+from ai.spatial_optimizer import compute_spatial_layout
+from backend.vision_reality import VisionImagineRequest, build_vision_reality
+
+
+@app.post("/vision/imagine")
+def vision_imagine(payload: VisionImagineRequest) -> dict:
+    plan_payload = {
+        "event_type": payload.event_type,
+        "city": payload.city,
+        "guest_capacity": payload.guest_capacity,
+        "season": payload.season,
+        "client_industry": payload.client_industry,
+        "catering_style": payload.catering_style,
+        "av_complexity": payload.av_complexity,
+        "max_budget_usd": payload.max_budget_usd,
+    }
+    plan_result = run_event_planner_agent(plan_payload)
+    spatial_layout = compute_spatial_layout(
+        guest_capacity=payload.guest_capacity,
+        catering_style=payload.catering_style,
+        av_complexity=payload.av_complexity,
+        city=payload.city,
+        event_type=payload.event_type,
+    )
+    if plan_result.get("status") == "completed":
+        plan_result["spatial_layout"] = spatial_layout
+        breakdown = (plan_result.get("budget_analysis") or {}).get("category_breakdown_usd")
+        if isinstance(breakdown, dict):
+            plan_result["effective_breakdown_usd"] = dict(breakdown)
+    vision_result = build_vision_reality(plan_result, payload, spatial_layout=spatial_layout)
+    return {
+        "plan": plan_result,
+        "vision": vision_result,
+    }
+app.mount("/static", StaticFiles(directory="frontend"), name="static")
+
+
+@app.get("/")
+def root():
+    return FileResponse("frontend/index.html")
