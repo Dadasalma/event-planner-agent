@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en" data-world="gala">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AURA — Spatial Direction House &amp; AI Production Atelier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css?v=4" />
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+  <canvas id="ambientLightCanvas" aria-hidden="true"></canvas>
+
+  <header class="chapter-rail">
+    <button type="button" class="house-mark" id="brandHomeBtn" aria-label="Return to Universe">
+      <span class="house-dot"></span>
+      <span class="house-name">AURA</span>
+      <span class="house-sub">SPATIAL DIRECTION HOUSE</span>
+    </button>
+
+    <nav class="chapter-nav" aria-label="Experience Chapters">
+      <button type="button" class="chap-btn active" data-chapter="universe">
+        <span class="chap-num">01</span>
+        <span class="chap-label">Universe</span>
+      </button>
+      <span class="chap-sep">-</span>
+      <button type="button" class="chap-btn" data-chapter="vision">
+        <span class="chap-num">02</span>
+        <span class="chap-label">Living Canvas</span>
+      </button>
+      <span class="chap-sep">-</span>
+      <button type="button" class="chap-btn" data-chapter="cocreate">
+        <span class="chap-num">03</span>
+        <span class="chap-label">AI Studio</span>
+      </button>
+      <span class="chap-sep">-</span>
+      <button type="button" class="chap-btn" data-chapter="curation">
+        <span class="chap-num">04</span>
+        <span class="chap-label">Curation</span>
+      </button>
+      <span class="chap-sep">-</span>
+      <button type="button" class="chap-btn" data-chapter="dossier">
+        <span class="chap-num">05</span>
+        <span class="chap-label">Connect &amp; Dossier</span>
+      </button>
+    </nav>
+
+    <div class="telemetry-pill" id="liveTelemetryPill">
+      <span class="tele-world" id="teleWorldTag">GALAS</span>
+      <span class="tele-div">.</span>
+      <strong id="teleEstimateVal">$0</strong>
+    </div>
+  </header>
+
+  <!-- CHAPTER 01: UNIVERSE -->
+  <main id="chapter-universe" class="chapter active">
+    <section class="exhibition-hero">
+      <div class="exhibition-margin-note">
+        <span>CHAPTER 01 / DISCOVER AN EVENT UNIVERSE</span>
+        <span>DEFAULT MILESTONE: CORPORATE GALA · HAIFA · 1,000 GUESTS</span>
+      </div>
+
+      <div class="exhibition-composition">
+        <div class="exhibition-typo-col">
+          <p class="issue-tag" id="uniWorldKicker">WORLD 05 - THE EXCLUSIVE</p>
+          <h1 class="exhibition-title">
+            Spaces shaped<br />
+            by emotion,<br />
+            <em>put into reality<br />before you build.</em>
+          </h1>
+
+          <p class="exhibition-manifesto" id="uniManifesto">
+            Describe a gala in Haifa or a keynote hall—AURA links a single validated event state across 3D spatial layout, ML budget prediction, ranked vendors, and human producers.
+          </p>
+
+          <div class="exhibition-actions">
+            <button type="button" class="btn-atelier-primary" id="beginVisionBtn">
+              Open Living Canvas -&gt;
+            </button>
+            <a href="#world-atelier-index" class="btn-atelier-link">
+              Explore 6 Event Worlds
+            </a>
+          </div>
+        </div>
+
+        <div class="exhibition-sculpture-col" id="heroParallaxFrame">
+          <div class="sculpture-backplate"></div>
+          <figure class="sculpture-main-frame">
+            <img
+              id="uniHeroMainImg"
+              src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&amp;fit=crop&amp;w=1400&amp;q=85"
+              alt="Atmospheric event architecture"
+            />
+            <figcaption class="sculpture-caption">
+              <span id="uniPhotoMeta">HAIFA . ARCHITECTURAL BLACK-TIE GALA</span>
+              <em id="uniPoeticLine">Candlelit drama, sculpted shadow, unhurried hospitality.</em>
+            </figcaption>
+          </figure>
+
+          <div class="floating-atelier-note" id="floatingNoteCard">
+            <span class="note-kicker">LIVE STUDIO SIGNAL</span>
+            <strong id="floatingWorldName">Galas</strong>
+            <p id="floatingWorldNote">Molten gold lighting, formal culinary pacing, and architectural banquet staging.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="world-atelier-index" class="world-curated-index">
+      <div class="index-header">
+        <div>
+          <span class="kicker">SIX DISTINCT ATMOSPHERES</span>
+          <h2>Choose the world your gathering belongs to.</h2>
+        </div>
+        <p class="index-cue">
+          Each world shifts lighting temperature, color architecture, and spatial layout. Select a world to materialize your vision in Chapter 02.
+        </p>
+      </div>
+
+      <div class="worlds-editorial-grid" id="worldsEditorialGrid"></div>
+    </section>
+  </main>
+
+  <!-- CHAPTER 02: LIVING CANVAS (TRIPTYCH ARCHITECTURE) -->
+  <section id="chapter-vision" class="chapter">
+    <div class="chapter-header-strip">
+      <div>
+        <span class="kicker">CHAPTER 02 / LIVING CANVAS (ILLUSTRATIVE 3D SIMULATION)</span>
+        <h2>See the room, the spatial geometry, and the light before production begins.</h2>
+      </div>
+      <div class="chapter-step-actions">
+        <button type="button" class="btn-atelier-ghost" data-goto="universe">&lt;- Universe</button>
+        <button type="button" class="btn-atelier-primary" data-goto="cocreate">Refine with AI -&gt;</button>
+      </div>
+    </div>
+
+    <div class="reality-prompt-ribbon">
+      <div class="ribbon-label">
+        <span class="kicker">IMAGINE A SCENE</span>
+        <strong>Describe what you picture:</strong>
+      </div>
+      <input
+        type="text"
+        id="visionQuickPrompt"
+        placeholder="e.g. Corporate gala in Haifa for 1,000 guests in Summer with plated fine dining"
+      />
+      <button type="button" class="btn-atelier-primary" id="visionImagineBtn">
+        Materialize Scene
+      </button>
+    </div>
+
+    <div class="aura-intelligence-strip" id="auraIntelligenceStrip">
+      <button type="button" class="intel-chip" data-intel="budget">
+        <span>ML BUDGET ENGINE (CLICK TO INSPECT)</span>
+        <strong id="intelBudgetSummary">Random Forest · 7 Categories</strong>
+      </button>
+      <button type="button" class="intel-chip" data-intel="vendors">
+        <span>VENDOR RANKING (CLICK TO INSPECT)</span>
+        <strong id="intelVendorSummary">70% Rating + 30% SLA</strong>
+      </button>
+      <button type="button" class="intel-chip" data-intel="spatial">
+        <span>SPATIAL &amp; GUARDRAILS (CLICK TO INSPECT)</span>
+        <strong id="intelSpatialStatus">Syncing spatial optimizer...</strong>
+      </button>
+    </div>
+
+    <div id="intelDrawerPanel" class="intel-drawer-panel hidden"></div>
+
+    <div class="vision-stage-grid">
+      <div class="vision-controls-sheet">
+        <div class="v-field">
+          <span class="field-kicker">01 . EVENT WORLD</span>
+          <div class="world-pill-strip" id="visionWorldPills"></div>
+        </div>
+
+        <div class="v-field">
+          <span class="field-kicker">02 . DESTINATION CITY</span>
+          <div class="seg-grid four" id="visionCityPills">
+            <button type="button" class="seg-btn active" data-city="Haifa">Haifa</button>
+            <button type="button" class="seg-btn" data-city="Ramat Gan">Ramat Gan</button>
+            <button type="button" class="seg-btn" data-city="Beer Sheva">Beer Sheva</button>
+            <button type="button" class="seg-btn" data-city="Petah Tikva">Petah Tikva</button>
+          </div>
+        </div>
+
+        <div class="v-field">
+          <div class="field-row-top">
+            <label class="field-kicker" for="visionGuestRange">03 . GUEST SCALE</label>
+            <strong class="accent-mono" id="visionGuestReadout">1,000 guests</strong>
+          </div>
+          <div class="preset-row">
+            <button type="button" class="preset-chip" data-guests="300">300 guests</button>
+            <button type="button" class="preset-chip active" data-guests="1000">1,000 guests</button>
+            <button type="button" class="preset-chip" data-guests="1500">1,500 guests</button>
+          </div>
+          <input type="range" id="visionGuestRange" min="20" max="5000" step="10" value="1000" class="atelier-slider" />
+          <div class="slider-markers">
+            <span>20 intimate</span>
+            <span>1,000 milestone</span>
+            <span>2,500 hall</span>
+            <span>5,000 arena</span>
+          </div>
+        </div>
+
+        <div class="v-two-col">
+          <div class="v-field">
+            <span class="field-kicker">04 . SEASON &amp; LIGHT</span>
+            <div class="seg-grid four" id="visionSeasonPills">
+              <button type="button" class="seg-btn" data-season="Spring">Spring</button>
+              <button type="button" class="seg-btn active" data-season="Summer">Summer</button>
+              <button type="button" class="seg-btn" data-season="Fall">Fall</button>
+              <button type="button" class="seg-btn" data-season="Winter">Winter</button>
+            </div>
+          </div>
+
+          <div class="v-field">
+            <span class="field-kicker">05 . STAGE &amp; AV RIG</span>
+            <div class="seg-grid five" id="visionAvPills">
+              <button type="button" class="seg-btn" data-av="1">T1</button>
+              <button type="button" class="seg-btn" data-av="2">T2</button>
+              <button type="button" class="seg-btn active" data-av="3">T3</button>
+              <button type="button" class="seg-btn" data-av="4">T4</button>
+              <button type="button" class="seg-btn" data-av="5">T5</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="v-two-col">
+          <div class="v-field">
+            <label class="field-kicker" for="visionCateringSelect">06 . TABLE &amp; HOSPITALITY</label>
+            <select id="visionCateringSelect" class="atelier-select">
+              <option value="Plated Fine Dining" selected>Plated Fine Dining</option>
+              <option value="Cocktail Reception">Cocktail Reception</option>
+              <option value="Buffet">Buffet</option>
+              <option value="Food Stations">Food Stations</option>
+            </select>
+          </div>
+
+          <div class="v-field">
+            <label class="field-kicker" for="visionIndustrySelect">07 . CLIENT DOMAIN</label>
+            <select id="visionIndustrySelect" class="atelier-select">
+              <option value="Healthcare" selected>Healthcare</option>
+              <option value="Technology">Technology</option>
+              <option value="Entertainment">Entertainment</option>
+              <option value="Media">Media</option>
+              <option value="Retail">Retail</option>
+              <option value="Consulting">Consulting</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="v-field cap-toggle-row">
+          <label class="atelier-check">
+            <input type="checkbox" id="visionCapCheck" />
+            <span>Optional budget ceiling (USD)</span>
+          </label>
+          <input type="number" id="visionCapInput" class="atelier-num hidden" min="2000" step="1000" value="65000" />
+        </div>
+      </div>
+
+      <div class="reality-board-column">
+        <!-- TRIPTYCH PANEL 01: THE BALLROOM (3D Interactive Scene) -->
+        <div class="spatial-stage-card" id="spatialStageCard">
+          <div id="threeCanvasHost" class="three-host" aria-hidden="true"></div>
+          <canvas id="spatialArchitectureCanvas" aria-hidden="true"></canvas>
+
+          <div class="spatial-hud-top">
+            <div>
+              <span class="spatial-kicker" id="spatialWorldTag">01 . THE BALLROOM — ILLUSTRATIVE 3D SIMULATION · NOT A VERIFIED VENUE BLUEPRINT</span>
+              <h4 id="spatialFloorTitle">Plated Fine Dining . 1,000 Guests (Haifa)</h4>
+            </div>
+            <div class="canvas-toolbar">
+              <button type="button" class="hud-chip" id="camModeBtn">3D Perspective</button>
+              <button type="button" class="hud-chip" id="resetCamBtn">Reset Camera</button>
+              <button type="button" class="hud-chip" id="lightMoodBtn">Mood: Season</button>
+              <span class="kelvin-badge" id="spatialKelvinBadge">5000K -&gt; 2700K</span>
+            </div>
+          </div>
+
+          <div class="spatial-hud-bottom">
+            <span id="spatialZoneReadout">Drag to orbit · Scroll to zoom · Round tables, chairs, stage &amp; lighting</span>
+            <span class="spatial-hint" id="spatialMetricsReadout">Syncing spatial optimizer...</span>
+          </div>
+        </div>
+
+        <!-- TRIPTYCH PANELS 02 & 03 -->
+        <div class="triptych-bottom-grid">
+          <!-- PANEL 02: SPATIAL INTELLIGENCE (Wireframe Zones & Exact Dimensions) -->
+          <section class="triptych-wireframe-card">
+            <div class="wireframe-head">
+              <div>
+                <span class="wireframe-kicker">02 . SPATIAL INTELLIGENCE</span>
+                <h4>Wireframe Zones &amp; Computed Dimensions</h4>
+              </div>
+              <span class="wireframe-badge" id="wireframeTotalAreaBadge">~1,902 m²</span>
+            </div>
+            <div class="wireframe-canvas-wrap">
+              <canvas id="spatialWireframeCanvas" width="520" height="270"></canvas>
+            </div>
+            <div class="wireframe-metrics-grid" id="wireframeMetricsGrid"></div>
+          </section>
+
+          <!-- PANEL 03: STAGE & ATMOSPHERE (Lighting Moods & Production Direction) -->
+          <section class="triptych-atmosphere-card">
+            <div class="atmo-head">
+              <div>
+                <span class="kicker" id="realityPaletteTag">03 . STAGE &amp; ATMOSPHERE</span>
+                <h3 id="realitySceneTitle">Black-Tie Ceremonial Gala Production in Haifa</h3>
+              </div>
+              <div class="reality-cost-pill">
+                <span>ML ESTIMATE</span>
+                <strong id="visionLiveUsd">$0</strong>
+                <small id="visionPerGuestUsd">$0 / guest</small>
+              </div>
+            </div>
+
+            <div class="atmo-stage-preview" id="atmoStagePreview">
+              <img id="atmoHeroStageImg" src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Stage lighting atmosphere" />
+              <div class="atmo-stage-overlay">
+                <span id="atmoLightingCaption">LIGHTING MOOD · SEASONAL KEY &amp; WARM BANQUET WASH</span>
+                <p id="directorNarrativeText">Syncing validated event configuration...</p>
+              </div>
+            </div>
+
+            <div class="spatial-zones-strip" id="spatialZonesStrip"></div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTER 03: AI STUDIO -->
+  <section id="chapter-cocreate" class="chapter">
+    <div class="chapter-header-strip">
+      <div>
+        <span class="kicker">CHAPTER 03 / COLLABORATE WITH AI</span>
+        <h2>Test ideas, trade-offs &amp; safety guardrails in real time.</h2>
+      </div>
+      <div class="chapter-step-actions">
+        <button type="button" class="btn-atelier-ghost" data-goto="vision">&lt;- Living Canvas</button>
+        <button type="button" class="btn-atelier-primary" data-goto="curation">Explore Budget &amp; Vendors -&gt;</button>
+      </div>
+    </div>
+
+    <div class="cocreate-layout">
+      <div class="director-table-card">
+        <span class="kicker">CREATIVE BRIEF TRANSLATOR</span>
+        <h3>Describe any change to your vision.</h3>
+        <p class="muted-editorial">
+          AURA parses your prompt into structured event parameters, updates the spatial layout, and recalculates the Random Forest budget model from one shared configuration.
+        </p>
+
+        <div class="brief-composer-box">
+          <textarea
+            id="aiBriefTextarea"
+            rows="3"
+            placeholder="Example: Corporate gala in Haifa for 1,000 guests in Summer with plated fine dining"
+          ></textarea>
+          <div class="brief-actions-row">
+            <button type="button" class="btn-atelier-primary" id="runAiBriefBtn">
+              Translate &amp; Update State
+            </button>
+            <span class="mono-status" id="briefFeedbackText">Ready . synced with Living Canvas</span>
+          </div>
+        </div>
+
+        <div class="prompt-suggestions">
+          <span class="field-kicker">TRY AN IMAGINED SCENARIO</span>
+          <div class="suggestion-pills">
+            <button type="button" class="prompt-chip" data-prompt="Corporate gala in Haifa for 1,000 guests in Summer with plated fine dining">
+              "Corporate gala in Haifa for 1,000 guests in Summer with plated fine dining"
+            </button>
+            <button type="button" class="prompt-chip" data-prompt="Corporate gala in Haifa for 1,500 guests in Summer with plated fine dining">
+              "Corporate gala in Haifa for 1,500 guests in Summer with plated fine dining"
+            </button>
+            <button type="button" class="prompt-chip" data-prompt="Tech Summit in Ramat Gan for 350 guests in Fall with buffet">
+              "Tech Summit in Ramat Gan for 350 guests in Fall with buffet"
+            </button>
+          </div>
+        </div>
+
+        <div class="guardrail-sandbox">
+          <span class="field-kicker">AI SAFETY &amp; ESCALATION GUARDRAILS</span>
+          <p class="small-editorial">
+            Verify safe abstention on unsupported cities or senior-producer escalation above 5,000 guests:
+          </p>
+          <div class="guardrail-btn-row">
+            <button type="button" class="btn-atelier-ghost" id="triggerCityGuardrail">
+              Test Unsupported City (Casablanca)
+            </button>
+            <button type="button" class="btn-atelier-ghost" id="triggerScaleGuardrail">
+              Test 8,500-Guest Escalation
+            </button>
+          </div>
+          <div id="guardrailInlineNotice" class="guardrail-inline-card hidden">
+            <strong id="gInlineTitle">Guardrail Active</strong>
+            <p id="gInlineReason"></p>
+            <button type="button" class="btn-atelier-primary" id="clearGuardrailBtn">Restore Valid Parameters</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="ai-intelligence-stack">
+        <div class="studio-card">
+          <div class="card-head-row">
+            <div>
+              <span class="kicker">WHAT-IF SCENARIO SIMULATOR</span>
+              <h3>Interactive Trade-Off Branches</h3>
+            </div>
+            <span class="mono-subtle">Click any scenario to apply</span>
+          </div>
+          <div class="whatif-list" id="aiWhatIfList"></div>
+        </div>
+
+        <div class="two-mini-cards">
+          <div class="studio-card">
+            <span class="kicker">ML COST DRIVERS</span>
+            <h3>What Shapes This Estimate</h3>
+            <p class="benchmark-line" id="aiBenchmarkLine">Historical benchmark: 50th percentile</p>
+            <div class="drivers-stack" id="aiDriversStack"></div>
+          </div>
+
+          <div class="studio-card">
+            <span class="kicker">PRODUCTION SIGNALS</span>
+            <h3>Risk &amp; Contingency Notes</h3>
+            <div class="risks-stack" id="aiRisksStack"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTER 04: CURATION -->
+  <section id="chapter-curation" class="chapter">
+    <div class="chapter-header-strip">
+      <div>
+        <span class="kicker">CHAPTER 04 / BUDGET &amp; CURATED VENDORS</span>
+        <h2>Seven financial categories &amp; ranked regional partners.</h2>
+      </div>
+      <div class="chapter-step-actions">
+        <button type="button" class="btn-atelier-ghost" data-goto="cocreate">&lt;- AI Studio</button>
+        <button type="button" class="btn-atelier-primary" data-goto="dossier">Connect &amp; Open Dossier -&gt;</button>
+      </div>
+    </div>
+
+    <div class="curation-overview-band">
+      <div class="curation-ring-box">
+        <svg id="curationDonutSvg" viewBox="0 0 220 220" aria-label="Seven category budget distribution"></svg>
+        <div class="ring-center-label">
+          <span>ML FORECAST</span>
+          <strong id="curationTotalText">$0</strong>
+        </div>
+      </div>
+
+      <div class="curation-bars-wrap">
+        <div class="card-head-row">
+          <span class="kicker">SEVEN OPERATIONAL CATEGORIES (USD)</span>
+          <span class="mono-subtle" id="curationSelectedQuote">Selected vendor lineup: $0</span>
+        </div>
+        <div class="curation-bars-grid" id="curationBarsGrid"></div>
+      </div>
+    </div>
+
+    <div id="curationCapWarning" class="cap-alert-strip hidden"></div>
+
+    <div class="curation-roster-section">
+      <div class="card-head-row">
+        <div>
+          <span class="kicker">PARTNER SELECTION GALLERY</span>
+          <h3>Click any vendor card to customize your production lineup.</h3>
+        </div>
+        <span class="mono-subtle">Scored 70% rating + 30% SLA (estimates, not confirmed bookings)</span>
+      </div>
+      <div class="curation-vendors-grid" id="curationVendorsGrid"></div>
+    </div>
+  </section>
+
+  <!-- CHAPTER 05: CONNECT & DOSSIER -->
+  <section id="chapter-dossier" class="chapter">
+    <div class="chapter-header-strip">
+      <div>
+        <span class="kicker">CHAPTER 05 / CONNECT &amp; PRODUCTION DOSSIER</span>
+        <h2>Vendor profiles, quotation inquiries, human planner &amp; dossier.</h2>
+      </div>
+      <div class="chapter-step-actions">
+        <button type="button" class="btn-atelier-ghost" data-goto="curation">&lt;- Edit Curation</button>
+        <button type="button" class="btn-atelier-ghost" id="dossierDownloadBtn">Export JSON</button>
+        <button type="button" class="btn-atelier-primary" id="dossierApproveBtn">Approve Dossier</button>
+      </div>
+    </div>
+
+    <div id="dossierGuardrailFallback" class="dossier-guardrail-sheet hidden">
+      <span class="kicker" id="dosGuardTag">GUARDRAIL INTERVENTION</span>
+      <h2 id="dosGuardHeadline">Human Producer Review Required</h2>
+      <p id="dosGuardBody"></p>
+      <div class="guardrail-btn-row">
+        <button type="button" class="btn-atelier-primary" id="dosEscalateHandoffBtn">Request Human Planner Handoff</button>
+        <button type="button" class="btn-atelier-ghost" id="dosGuardResetBtn">Return to Valid Event</button>
+      </div>
+      <div id="dosEscalationStatus" class="inquiry-status-banner hidden"></div>
+    </div>
+
+    <article id="dossierBook" class="dossier-book">
+      <header class="dossier-cover-spread">
+        <div class="cover-copy">
+          <span class="cover-kicker" id="dosCoverKicker">AURA SPATIAL DIRECTION HOUSE . PRODUCTION PROPOSAL</span>
+          <h1 class="cover-title" id="dosCoverTitle">Galas - Haifa</h1>
+          <p class="cover-subtitle" id="dosCoverSubtitle">
+            1,000 guests . Summer . Plated Fine Dining . Production Tier 3
+          </p>
+          <p class="cover-narrative" id="dosCoverNarrative"></p>
+          <div id="dosApprovedStamp" class="approved-stamp hidden">
+            PROPOSAL DRAFT APPROVED FOR REVIEW . NOT A BINDING BOOKING
+          </div>
+        </div>
+
+        <div class="cover-visual">
+          <img
+            id="dosCoverImg"
+            src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"
+            alt="Event atmosphere cover"
+          />
+        </div>
+      </header>
+
+      <section class="dossier-sheet-block">
+        <div class="card-head-row">
+          <div>
+            <span class="kicker">HUMAN CONNECTION &amp; QUOTATION INQUIRIES</span>
+            <h3>Appointed Vendor Profiles &amp; Planner Handoff</h3>
+          </div>
+          <span class="mono-subtle">Dataset records only · No fabricated contact info or live booking holds</span>
+        </div>
+
+        <div class="connect-grid" id="dosVendorConnectGrid"></div>
+
+        <div class="planner-handoff-box">
+          <div>
+            <span class="kicker">HUMAN EVENT PLANNER</span>
+            <strong>Request Human Producer Guidance</strong>
+            <p class="small-editorial">
+              Connect with a human event planner to review layout trade-offs, capacity rules, or vendor outreach without automated booking claims.
+            </p>
+          </div>
+          <div class="handoff-controls">
+            <input type="text" id="plannerNoteInput" class="atelier-select" placeholder="Optional note (e.g., review 1,000-guest Haifa flow)" />
+            <button type="button" class="btn-atelier-primary" id="requestPlannerBtn">Request Planner Handoff</button>
+          </div>
+          <div id="plannerHandoffLog" class="inquiry-log"></div>
+        </div>
+      </section>
+
+      <section class="dossier-sheet-block">
+        <div class="card-head-row">
+          <div>
+            <span class="kicker">VISUAL DIRECTION BOARD</span>
+            <h3>Materialized Scene Lookbook</h3>
+          </div>
+          <span class="mono-subtle" id="dosPaletteNote"></span>
+        </div>
+        <div class="sensory-triptych" id="dosSensoryTriptych"></div>
+      </section>
+
+      <section class="dossier-sheet-block">
+        <div class="dossier-kpis">
+          <div class="d-kpi">
+            <span>ESTIMATED TOTAL SPEND</span>
+            <strong id="dosKpiTotal">$0</strong>
+            <small id="dosKpiPerGuest">$0 per guest</small>
+          </div>
+          <div class="d-kpi">
+            <span>CURATED VENDOR RANGE</span>
+            <strong id="dosKpiVendorRange">$0</strong>
+            <small id="dosKpiSla">0% average SLA compliance</small>
+          </div>
+          <div class="d-kpi">
+            <span>HISTORICAL BENCHMARK</span>
+            <strong id="dosKpiPercentile">50th percentile</strong>
+            <small id="dosKpiMedian">Dataset median: $0</small>
+          </div>
+          <div class="d-kpi">
+            <span>AI ENGINE LATENCY</span>
+            <strong id="dosKpiLatency">0.00s</strong>
+            <small id="dosKpiTools">Random Forest + Vendor Ranker</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="dossier-sheet-block">
+        <div class="card-head-row">
+          <div>
+            <span class="kicker">FINANCIAL &amp; PARTNER SCHEDULE</span>
+            <h3>Seven Operational Categories &amp; Appointed Vendors</h3>
+          </div>
+          <span class="mono-subtle">ALL FIGURES IN USD</span>
+        </div>
+        <div class="dossier-ledger-table" id="dosLedgerTable"></div>
+      </section>
+
+      <div class="dossier-closing-grid">
+        <section class="dossier-sheet-block">
+          <span class="kicker">DAY-OF ARCHITECTURE</span>
+          <h3>Production Run of Show</h3>
+          <div class="dossier-timeline" id="dosTimelineList"></div>
+        </section>
+
+        <section class="dossier-sheet-block">
+          <span class="kicker">PARTNER COMMISSIONING</span>
+          <h3>Vendor RFP Drafts</h3>
+          <div class="dossier-rfps" id="dosRfpList"></div>
+        </section>
+      </div>
+    </article>
+  </section>
+
+  <script type="module" src="/static/app.js?v=4"></script>
+</body>
+</html>
